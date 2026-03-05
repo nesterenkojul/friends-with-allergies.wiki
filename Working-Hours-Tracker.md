@@ -3,7 +3,7 @@
 | 23.01.2026 | Ricky | 3 hours | Boolean search tool |
 |            | Ricky | 2 hours | Menu highlights scraper |
 | 24.01.2026 | Julia | 2 hours | Review scraper |
-| 19.01.2026 | Yi Li | 1 hours | Index article & modify codes|
+| 19.01.2026 | Yi Li | 1 hours | Index articles & modify codes|
 
 |   Week 3   |       |         |    |
 |------------|-------|---------|----|
