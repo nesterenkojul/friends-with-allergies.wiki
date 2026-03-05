@@ -20,12 +20,12 @@
 |   Week 5   |       |         |    |
 |------------|-------|---------|----|
 | 11.02.2026 | Julia | 6 hours | Enriched and cached the dataset (translations, embeddings, scores) |
-| 15.02.2026 | Yi Li | 4 hours | Write codes for specific allergy score and weighted total score |
+| 15.02.2026 | Yi Li | 3 hours | Write codes for specific allergy score and weighted total score |
 
 |   Week 6   |       |         |    |
 |------------|-------|---------|----|
 | 16.02.2026 | Julia | 5 hours | Data Visualisation |
-| 17.02.2026 | Yi Li | 6 hours | Update codes for specific allergy score and weighted total score after discussion with group members, rank restaurants based on total score, connect to different searches for the application |
+| 17.02.2026 | Yi Li | 4.5 hours | Update codes for specific allergy score and weighted total score after discussion with group members, rank restaurants based on total score, connect to different searches for the application |
 
 |   Week 7   |       |         |    |
 |------------|-------|---------|----|
